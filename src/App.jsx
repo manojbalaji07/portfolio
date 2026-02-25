@@ -19,7 +19,7 @@ export default function App() {
   }, [darkMode]);
 
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100 transition-colors duration-300">
+    <div className="min-h-screen bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-300">
       <Navbar darkMode={darkMode} toggleDarkMode={() => setDarkMode((p) => !p)} />
       <main>
         <Hero />

@@ -15,7 +15,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-950 px-6"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-50 dark:bg-gray-950 px-6"
     >
       {/* Orbs */}
       <div className="absolute top-24 left-1/4  w-[500px] h-[500px] bg-blue-600/10  rounded-full blur-3xl pointer-events-none" />
@@ -23,7 +23,7 @@ export default function Hero() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-indigo-500/5 rounded-full blur-3xl pointer-events-none" />
 
       {/* Grid */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:48px_48px] pointer-events-none" />
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808010_1px,transparent_1px),linear-gradient(to_bottom,#80808010_1px,transparent_1px)] bg-[size:48px_48px] pointer-events-none" />
 
       <motion.div
         variants={container}
@@ -31,25 +31,19 @@ export default function Hero() {
         animate="show"
         className="relative z-10 max-w-4xl mx-auto text-center"
       >
-        {/* Status badge */}
-        <motion.div variants={item} className="mb-7 inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/25 text-blue-300 text-sm font-medium">
-          <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse" />
-          Open to Internship & Full-time Opportunities
-        </motion.div>
-
         {/* Name */}
-        <motion.h1 variants={item} className="text-5xl md:text-7xl font-black text-white mb-4 leading-tight tracking-tight">
+        <motion.h1 variants={item} className="text-5xl md:text-7xl font-black text-gray-900 dark:text-white mb-4 leading-tight tracking-tight">
           Hi, I'm{' '}
           <span className="gradient-text">Manoj Balaji</span>
         </motion.h1>
 
         {/* Subtitle */}
-        <motion.p variants={item} className="text-xl md:text-2xl font-semibold text-gray-400 mb-5">
+        <motion.p variants={item} className="text-xl md:text-2xl font-semibold text-gray-500 dark:text-gray-400 mb-5">
           Full Stack Developer&nbsp;&nbsp;·&nbsp;&nbsp;AI & Data Science Student
         </motion.p>
 
         {/* Description */}
-        <motion.p variants={item} className="max-w-2xl mx-auto text-gray-400 text-lg leading-relaxed mb-10">
+        <motion.p variants={item} className="max-w-2xl mx-auto text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-10">
           B.Tech student specializing in Artificial Intelligence & Data Science, passionate about
           building scalable full-stack applications and intelligent systems.
         </motion.p>
@@ -67,7 +61,7 @@ export default function Hero() {
           <motion.a
             href="/Manoj_Balaji_Resume.pdf"
             download="Manoj_Balaji_Resume.pdf"
-            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/20 text-gray-200 hover:border-blue-400 hover:text-blue-400 font-semibold rounded-2xl transition-all duration-200 backdrop-blur"
+            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-gray-300 dark:border-white/20 text-gray-700 dark:text-gray-200 hover:border-blue-500 hover:text-blue-600 dark:hover:border-blue-400 dark:hover:text-blue-400 font-semibold rounded-2xl transition-all duration-200"
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.97 }}
           >
@@ -77,7 +71,7 @@ export default function Hero() {
 
         {/* Socials */}
         <motion.div variants={item} className="flex items-center justify-center gap-4">
-          <span className="text-sm text-gray-500">Find me on</span>
+          <span className="text-sm text-gray-500 dark:text-gray-500">Find me on</span>
           <div className="flex gap-3">
             {[
               { icon: FaGithub,   href: 'https://github.com/manojbalaji07',        label: 'GitHub' },
@@ -89,7 +83,7 @@ export default function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="p-3 rounded-xl bg-white/5 border border-white/10 hover:bg-blue-500/20 hover:border-blue-500/40 hover:text-blue-400 text-gray-400 transition-all duration-200"
+                className="p-3 rounded-xl bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 hover:bg-blue-50 dark:hover:bg-blue-500/20 hover:border-blue-300 dark:hover:border-blue-500/40 hover:text-blue-600 dark:hover:text-blue-400 text-gray-500 dark:text-gray-400 transition-all duration-200"
                 whileHover={{ scale: 1.15, y: -2 }}
                 whileTap={{ scale: 0.9 }}
               >
@@ -107,7 +101,7 @@ export default function Hero() {
         transition={{ delay: 1.6 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1"
       >
-        <span className="text-xs text-gray-600">Scroll down</span>
+        <span className="text-xs text-gray-400 dark:text-gray-600">Scroll down</span>
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ repeat: Infinity, duration: 1.5 }}

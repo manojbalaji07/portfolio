@@ -63,10 +63,9 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-24 px-6 bg-gray-900">
+    <section id="projects" className="py-24 px-6 bg-white dark:bg-gray-900">
       <div className="max-w-6xl mx-auto">
 
-        {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -74,22 +73,20 @@ export default function Projects() {
           transition={{ duration: 0.55 }}
           className="text-center mb-16"
         >
-          <p className="text-blue-400 font-semibold text-sm uppercase tracking-widest mb-3">What I've built</p>
-          <h2 className="text-4xl md:text-5xl font-black text-white mb-4">Featured Projects</h2>
+          <p className="text-blue-600 dark:text-blue-400 font-semibold text-sm uppercase tracking-widest mb-3">What I've built</p>
+          <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-4">Featured Projects</h2>
           <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mx-auto mb-5" />
-          <p className="text-gray-400 max-w-xl mx-auto">
-            A collection of projects I've built — spanning full-stack web apps, enterprise systems, and AI/ML solutions.
+          <p className="text-gray-500 dark:text-gray-400 max-w-xl mx-auto">
+            A collection of projects I've built — spanning full-stack web apps, enterprise systems, and modern UIs.
           </p>
         </motion.div>
 
-        {/* Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
           {projects.map((p, i) => (
             <ProjectCard key={p.id} project={p} index={i} />
           ))}
         </div>
 
-        {/* GitHub CTA */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -100,7 +97,7 @@ export default function Projects() {
           <motion.a
             href="https://github.com/manojbalaji07"
             target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/15 text-gray-300 hover:border-blue-400 hover:text-blue-400 font-semibold rounded-2xl transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-4 border-2 border-gray-300 dark:border-white/15 text-gray-600 dark:text-gray-300 hover:border-blue-500 hover:text-blue-600 dark:hover:border-blue-400 dark:hover:text-blue-400 font-semibold rounded-2xl transition-all duration-300"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
           >
