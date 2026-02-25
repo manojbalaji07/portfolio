@@ -18,13 +18,13 @@ export default function ProjectCard({ project, index }) {
     >
       {/* Banner */}
       <div className={`relative h-48 bg-gradient-to-br ${gradient} overflow-hidden flex-shrink-0`}>
-        {image && (
+        {image ? (
           <img
             src={image}
             alt={title}
-            className="w-full h-full object-cover mix-blend-overlay opacity-60 group-hover:scale-105 transition-transform duration-500"
+            className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
           />
-        )}
+        ) : null}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
         <div className="absolute top-4 left-4 flex gap-2 flex-wrap">
           <span className="px-3 py-1 rounded-full bg-black/40 backdrop-blur text-white text-xs font-semibold border border-white/20">
