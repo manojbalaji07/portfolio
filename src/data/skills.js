@@ -1,6 +1,6 @@
-import { FaReact, FaNodeJs, FaGitAlt, FaDatabase } from 'react-icons/fa';
-import { SiJavascript, SiHtml5, SiCss3, SiExpress, SiMongodb, SiTailwindcss, SiPostman, SiVite } from 'react-icons/si';
-import { VscCode } from 'react-icons/vsc';
+import { FaReact, FaGitAlt, FaDatabase, FaGithub, FaJava } from 'react-icons/fa';
+import { SiJavascript, SiHtml5, SiCss3, SiSpringboot, SiMysql, SiPython, SiOpencv } from 'react-icons/si';
+import { TbBrandCpp } from 'react-icons/tb';
 
 export const skillCategories = [
   {
@@ -14,29 +14,29 @@ export const skillCategories = [
       { name: 'JavaScript', icon: SiJavascript, color: 'text-yellow-400' },
       { name: 'HTML5', icon: SiHtml5, color: 'text-orange-500' },
       { name: 'CSS3', icon: SiCss3, color: 'text-blue-500' },
-      { name: 'Tailwind CSS', icon: SiTailwindcss, color: 'text-teal-400' },
-      { name: 'Vite', icon: SiVite, color: 'text-purple-400' },
     ],
   },
   {
     id: 2,
     category: 'Backend',
-    icon: FaNodeJs,
-    color: 'text-green-400',
-    bg: 'bg-green-500/10 border-green-500/20',
+    icon: FaJava,
+    color: 'text-red-400',
+    bg: 'bg-red-500/10 border-red-500/20',
     skills: [
-      { name: 'Node.js', icon: FaNodeJs, color: 'text-green-400' },
-      { name: 'Express.js', icon: SiExpress, color: 'text-gray-400' },
+      { name: 'Java', icon: FaJava, color: 'text-red-400' },
+      { name: 'Spring Boot', icon: SiSpringboot, color: 'text-green-500' },
+      { name: 'Python', icon: SiPython, color: 'text-yellow-400' },
+      { name: 'C++', icon: TbBrandCpp, color: 'text-blue-500' },
     ],
   },
   {
     id: 3,
     category: 'Database',
     icon: FaDatabase,
-    color: 'text-emerald-400',
-    bg: 'bg-emerald-500/10 border-emerald-500/20',
+    color: 'text-blue-400',
+    bg: 'bg-blue-500/10 border-blue-500/20',
     skills: [
-      { name: 'MongoDB', icon: SiMongodb, color: 'text-green-500' },
+      { name: 'MySQL', icon: SiMysql, color: 'text-blue-500' },
     ],
   },
   {
@@ -47,8 +47,8 @@ export const skillCategories = [
     bg: 'bg-orange-500/10 border-orange-500/20',
     skills: [
       { name: 'Git', icon: FaGitAlt, color: 'text-orange-500' },
-      { name: 'VS Code', icon: VscCode, color: 'text-blue-400' },
-      { name: 'Postman', icon: SiPostman, color: 'text-orange-400' },
+      { name: 'GitHub', icon: FaGithub, color: 'text-gray-400' },
+      { name: 'OpenCV', icon: SiOpencv, color: 'text-green-400' },
     ],
   },
 ];
